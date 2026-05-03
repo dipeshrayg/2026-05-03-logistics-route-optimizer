@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logistics Route Optimizer</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.1.1/d3.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lodash.js/4.17.21/lodash.min.js"></script>
+    <script src="graph.js" defer></script>
+    <script src="dijkstra.js" defer></script>
+    <script src="data.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Logistics Route Optimizer</h1>
+    </header>
+    <main>
+        <div class="controls">
+            <button id="addNodeBtn">Add Node</button>
+            <button id="addEdgeBtn">Add Edge</button>
+            <button id="removeNodeBtn">Remove Node</button>
+            <button id="calculatePathBtn">Calculate Optimal Path</button>
+            <button id="clearGraphBtn">Clear Graph</button>
+            <button id="fullscreenBtn">Fullscreen</button>
+        </div>
+        <div id="graph-container" aria-labelledby="graphTitle">
+            <p id="graphTitle" hidden>Graph visualization area</p>
+        </div>
+        <div id="status" role="status" aria-live="polite"></div>
+    </main>
+    <footer>
+        <p>&copy; 2023 Logistics Route Optimizer</p>
+    </footer>
+</body>
+</html>
